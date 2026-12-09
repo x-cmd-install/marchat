@@ -48,12 +48,12 @@ Total: **37,756** lines of code across **177** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 4 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 2 | 0 | 5 | 0 | 0 | 5 |
-| last180d | 2026-06-11 | 9 | 19 | 5 | 7 | 0 | 93 |
-| 360d | 2025-12-13 | 22 | 30 | 5 | 10 | 0 | 242 |
-| last720d | 2024-12-18 | 68 | 45 | 5 | 39 | 0 | 781 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 4 | 0 | 0 | 0 |
+| 90d | 2026-09-10 | 2 | 0 | 5 | 0 | 0 | 5 |
+| last180d | 2026-06-12 | 9 | 19 | 5 | 7 | 0 | 93 |
+| 360d | 2025-12-14 | 22 | 30 | 5 | 10 | 0 | 242 |
+| last720d | 2024-12-19 | 68 | 45 | 5 | 39 | 0 | 781 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for marchat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:25:14Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:38:06Z._
