@@ -14,12 +14,12 @@ x install marchat
 
 ## Code insight
 
-Total: **37,756** lines of code across **177** files in the top 5 languages.
+Total: **38,389** lines of code across **186** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 35,828 | 2,675 | 5,282 | 121 |
-| Yaml | 587 | 47 | 3 | 38 |
+| Go | 36,323 | 2,687 | 5,314 | 121 |
+| Yaml | 725 | 56 | 3 | 47 |
 | Sh | 471 | 61 | 80 | 6 |
 | PowerShell | 372 | 54 | 87 | 7 |
 | Json | 231 | 0 | 1 | 5 |
@@ -32,8 +32,8 @@ Total: **37,756** lines of code across **177** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.3.8` (2026-10-01)
-- **Last commit**: 2026-10-01
+- **Latest**: `v1.3.11` (2026-12-09)
+- **Last commit**: 2026-12-09
 - **Assets in release**: 5
 
 ## Popularity
@@ -42,28 +42,28 @@ Total: **37,756** lines of code across **177** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 45 · **Open PRs**: 5 · **Closed issues**: 39 · **Open issues**: 0 · **Commits**: 781
+- **Releases**: 71 · **Merged PRs**: 45 · **Open PRs**: 0 · **Closed issues**: 39 · **Open issues**: 0 · **Commits**: 794
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 4 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 2 | 0 | 5 | 0 | 0 | 5 |
-| last180d | 2026-06-12 | 9 | 19 | 5 | 7 | 0 | 93 |
-| 360d | 2025-12-14 | 22 | 30 | 5 | 10 | 0 | 242 |
-| last720d | 2024-12-19 | 68 | 45 | 5 | 39 | 0 | 781 |
+| 30d | 2026-11-10 | 3 | 0 | 0 | 0 | 0 | 12 |
+| last60d | 2026-10-11 | 3 | 0 | 0 | 0 | 0 | 12 |
+| 90d | 2026-09-11 | 5 | 0 | 0 | 0 | 0 | 17 |
+| last180d | 2026-06-13 | 12 | 19 | 0 | 7 | 0 | 105 |
+| 360d | 2025-12-15 | 25 | 30 | 0 | 10 | 0 | 254 |
+| last720d | 2024-12-20 | 71 | 45 | 0 | 39 | 0 | 794 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [marchat-v1.3.8-darwin-amd64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.8/marchat-v1.3.8-darwin-amd64.zip) | 26.3 MiB | `native/darwin/x64` |
-| [marchat-v1.3.8-darwin-arm64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.8/marchat-v1.3.8-darwin-arm64.zip) | 25.0 MiB | `native/darwin/arm64` |
-| [marchat-v1.3.8-linux-amd64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.8/marchat-v1.3.8-linux-amd64.zip) | 25.5 MiB | `native/linux/x64` |
-| [marchat-v1.3.8-linux-arm64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.8/marchat-v1.3.8-linux-arm64.zip) | 23.7 MiB | `native/linux/arm64` |
-| [marchat-v1.3.8-windows-amd64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.8/marchat-v1.3.8-windows-amd64.zip) | 25.9 MiB | `native/win/x64` |
+| [marchat-v1.3.11-darwin-amd64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.11/marchat-v1.3.11-darwin-amd64.zip) | 26.4 MiB | `native/darwin/x64` |
+| [marchat-v1.3.11-darwin-arm64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.11/marchat-v1.3.11-darwin-arm64.zip) | 25.2 MiB | `native/darwin/arm64` |
+| [marchat-v1.3.11-linux-amd64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.11/marchat-v1.3.11-linux-amd64.zip) | 25.8 MiB | `native/linux/x64` |
+| [marchat-v1.3.11-linux-arm64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.11/marchat-v1.3.11-linux-arm64.zip) | 24.0 MiB | `native/linux/arm64` |
+| [marchat-v1.3.11-windows-amd64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.11/marchat-v1.3.11-windows-amd64.zip) | 26.1 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for marchat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:38:06Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:41:28Z._

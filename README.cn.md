@@ -14,12 +14,12 @@ x install marchat
 
 ## 代码洞察
 
-合计: **37,756** 行代码（覆盖前 5 种语言、共 **177** 个文件）。
+合计: **38,389** 行代码（覆盖前 5 种语言、共 **186** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 35,828 | 2,675 | 5,282 | 121 |
-| Yaml | 587 | 47 | 3 | 38 |
+| Go | 36,323 | 2,687 | 5,314 | 121 |
+| Yaml | 725 | 56 | 3 | 47 |
 | Sh | 471 | 61 | 80 | 6 |
 | PowerShell | 372 | 54 | 87 | 7 |
 | Json | 231 | 0 | 1 | 5 |
@@ -32,8 +32,8 @@ x install marchat
 
 ## 发布
 
-- **最新版本**: `v1.3.8` (2026-10-01)
-- **最近提交**: 2026-10-01
+- **最新版本**: `v1.3.11` (2026-12-09)
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 5 个
 
 ## 流行度
@@ -42,28 +42,28 @@ x install marchat
 
 ## 累计统计
 
-- **发布数**: 68 · **已合并 PR**: 45 · **开放 PR**: 5 · **已关闭 issue**: 39 · **开放 issue**: 0 · **提交数**: 781
+- **发布数**: 71 · **已合并 PR**: 45 · **开放 PR**: 0 · **已关闭 issue**: 39 · **开放 issue**: 0 · **提交数**: 794
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 4 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 2 | 0 | 5 | 0 | 0 | 5 |
-| last180d | 2026-06-12 | 9 | 19 | 5 | 7 | 0 | 93 |
-| 360d | 2025-12-14 | 22 | 30 | 5 | 10 | 0 | 242 |
-| last720d | 2024-12-19 | 68 | 45 | 5 | 39 | 0 | 781 |
+| 30d | 2026-11-10 | 3 | 0 | 0 | 0 | 0 | 12 |
+| last60d | 2026-10-11 | 3 | 0 | 0 | 0 | 0 | 12 |
+| 90d | 2026-09-11 | 5 | 0 | 0 | 0 | 0 | 17 |
+| last180d | 2026-06-13 | 12 | 19 | 0 | 7 | 0 | 105 |
+| 360d | 2025-12-15 | 25 | 30 | 0 | 10 | 0 | 254 |
+| last720d | 2024-12-20 | 71 | 45 | 0 | 39 | 0 | 794 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [marchat-v1.3.8-darwin-amd64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.8/marchat-v1.3.8-darwin-amd64.zip) | 26.3 MiB | `native/darwin/x64` |
-| [marchat-v1.3.8-darwin-arm64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.8/marchat-v1.3.8-darwin-arm64.zip) | 25.0 MiB | `native/darwin/arm64` |
-| [marchat-v1.3.8-linux-amd64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.8/marchat-v1.3.8-linux-amd64.zip) | 25.5 MiB | `native/linux/x64` |
-| [marchat-v1.3.8-linux-arm64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.8/marchat-v1.3.8-linux-arm64.zip) | 23.7 MiB | `native/linux/arm64` |
-| [marchat-v1.3.8-windows-amd64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.8/marchat-v1.3.8-windows-amd64.zip) | 25.9 MiB | `native/win/x64` |
+| [marchat-v1.3.11-darwin-amd64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.11/marchat-v1.3.11-darwin-amd64.zip) | 26.4 MiB | `native/darwin/x64` |
+| [marchat-v1.3.11-darwin-arm64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.11/marchat-v1.3.11-darwin-arm64.zip) | 25.2 MiB | `native/darwin/arm64` |
+| [marchat-v1.3.11-linux-amd64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.11/marchat-v1.3.11-linux-amd64.zip) | 25.8 MiB | `native/linux/x64` |
+| [marchat-v1.3.11-linux-arm64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.11/marchat-v1.3.11-linux-arm64.zip) | 24.0 MiB | `native/linux/arm64` |
+| [marchat-v1.3.11-windows-amd64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.11/marchat-v1.3.11-windows-amd64.zip) | 26.1 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -74,4 +74,4 @@ marchat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T11:38:06Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T14:41:28Z._
