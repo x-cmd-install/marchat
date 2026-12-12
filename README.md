@@ -42,18 +42,18 @@ Total: **38,389** lines of code across **186** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 45 · **Open PRs**: 0 · **Closed issues**: 39 · **Open issues**: 0 · **Commits**: 794
+- **Releases**: 71 · **Merged PRs**: 45 · **Open PRs**: 2 · **Closed issues**: 39 · **Open issues**: 0 · **Commits**: 794
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 3 | 0 | 0 | 0 | 0 | 12 |
-| last60d | 2026-10-12 | 3 | 0 | 0 | 0 | 0 | 12 |
-| 90d | 2026-09-12 | 5 | 0 | 0 | 0 | 0 | 17 |
-| last180d | 2026-06-14 | 12 | 19 | 0 | 7 | 0 | 105 |
-| 360d | 2025-12-16 | 25 | 30 | 0 | 10 | 0 | 254 |
-| last720d | 2024-12-21 | 71 | 45 | 0 | 39 | 0 | 794 |
+| 30d | 2026-11-12 | 3 | 0 | 2 | 0 | 0 | 12 |
+| last60d | 2026-10-13 | 3 | 0 | 2 | 0 | 0 | 12 |
+| 90d | 2026-09-13 | 4 | 0 | 2 | 0 | 0 | 17 |
+| last180d | 2026-06-15 | 12 | 19 | 2 | 7 | 0 | 105 |
+| 360d | 2025-12-17 | 25 | 30 | 2 | 10 | 0 | 254 |
+| last720d | 2024-12-22 | 71 | 45 | 2 | 39 | 0 | 794 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for marchat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:34:48Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:50:06Z._
