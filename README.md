@@ -48,12 +48,12 @@ Total: **38,389** lines of code across **186** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 0 | 2 | 0 | 0 | 12 |
-| last60d | 2026-10-22 | 3 | 0 | 2 | 0 | 0 | 12 |
-| 90d | 2026-09-22 | 4 | 0 | 2 | 0 | 0 | 15 |
-| last180d | 2026-06-24 | 12 | 18 | 2 | 6 | 0 | 81 |
-| 360d | 2025-12-26 | 25 | 30 | 2 | 10 | 0 | 252 |
-| last720d | 2024-12-31 | 71 | 45 | 2 | 39 | 0 | 794 |
+| 30d | 2026-11-22 | 3 | 0 | 2 | 0 | 0 | 12 |
+| last60d | 2026-10-23 | 3 | 0 | 2 | 0 | 0 | 12 |
+| 90d | 2026-09-23 | 4 | 0 | 2 | 0 | 0 | 15 |
+| last180d | 2026-06-25 | 12 | 18 | 2 | 6 | 0 | 81 |
+| 360d | 2025-12-27 | 25 | 30 | 2 | 10 | 0 | 252 |
+| last720d | 2025-01-01 | 71 | 45 | 2 | 39 | 0 | 794 |
 
 ## Release assets
 
@@ -65,10 +65,6 @@ Total: **38,389** lines of code across **186** files in the top 5 languages.
 | [marchat-v1.3.11-linux-arm64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.11/marchat-v1.3.11-linux-arm64.zip) | 24.0 MiB | `native/linux/arm64` |
 | [marchat-v1.3.11-windows-amd64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.11/marchat-v1.3.11-windows-amd64.zip) | 26.1 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **2** distros on [repology.org](https://repology.org/project/marchat). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for marchat lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `marchat` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -78,4 +74,4 @@ Install metadata for marchat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:42:11Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:48:29Z._

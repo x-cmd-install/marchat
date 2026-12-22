@@ -48,12 +48,12 @@ x install marchat
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 0 | 2 | 0 | 0 | 12 |
-| last60d | 2026-10-22 | 3 | 0 | 2 | 0 | 0 | 12 |
-| 90d | 2026-09-22 | 4 | 0 | 2 | 0 | 0 | 15 |
-| last180d | 2026-06-24 | 12 | 18 | 2 | 6 | 0 | 81 |
-| 360d | 2025-12-26 | 25 | 30 | 2 | 10 | 0 | 252 |
-| last720d | 2024-12-31 | 71 | 45 | 2 | 39 | 0 | 794 |
+| 30d | 2026-11-22 | 3 | 0 | 2 | 0 | 0 | 12 |
+| last60d | 2026-10-23 | 3 | 0 | 2 | 0 | 0 | 12 |
+| 90d | 2026-09-23 | 4 | 0 | 2 | 0 | 0 | 15 |
+| last180d | 2026-06-25 | 12 | 18 | 2 | 6 | 0 | 81 |
+| 360d | 2025-12-27 | 25 | 30 | 2 | 10 | 0 | 252 |
+| last720d | 2025-01-01 | 71 | 45 | 2 | 39 | 0 | 794 |
 
 ## Release 资产
 
@@ -65,10 +65,6 @@ x install marchat
 | [marchat-v1.3.11-linux-arm64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.11/marchat-v1.3.11-linux-arm64.zip) | 24.0 MiB | `native/linux/arm64` |
 | [marchat-v1.3.11-windows-amd64.zip](https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.11/marchat-v1.3.11-windows-amd64.zip) | 26.1 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/marchat) 上共有 **2** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
-
 ## 改进这些数据
 
 marchat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `marchat` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -78,4 +74,4 @@ marchat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:42:12Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:48:30Z._
